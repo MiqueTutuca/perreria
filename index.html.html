@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[TuNombre] | Cuidador/a de Perros en [Tu Ciudad]</title>
+  <meta name="description" content="Cuidado de perros confiable en [Tu Ciudad]. Paseos, visitas a domicilio y guardería en casa. Experiencia, referencias y amor por los animales." />
+  <meta property="og:title" content="[TuNombre] • Cuidado de Perros en [Tu Ciudad]" />
+  <meta property="og:description" content="Paseos, visitas y guardería. Reserva por WhatsApp en un toque." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://[tudominio].com" />
+  <meta property="og:image" content="https://[tudominio].com/og-foto-perro.jpg" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root{--bg:#0b1020;--card:#0f172a;--muted:#94a3b8;--brand:#0ea5e9;--brand-2:#22d3ee;--ok:#16a34a;--text:#e5e7eb}
+    *{box-sizing:border-box}html,body{margin:0;height:100%}
+    body{font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif; color:var(--text); background: radial-gradient(1200px 600px at 20% -10%, rgba(34,211,238,.2), transparent 60%),
+          radial-gradient(900px 500px at 120% 10%, rgba(14,165,233,.18), transparent 60%),
+          linear-gradient(180deg, #0b132a 0%, #0b1020 60%);
+         }
+    a{color:inherit}
+    .container{width:min(1100px,92%); margin-inline:auto}
+    header{padding:28px 0}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
+    .logo svg{width:28px;height:28px}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{border:1px solid rgba(255,255,255,.12);padding:10px 14px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;backdrop-filter: blur(8px)}
+    .btn--primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));border:0;color:#00111a;font-weight:700}
+    .btn:hover{transform:translateY(-1px)}
+
+    .hero{padding:40px 0 24px; text-align:center}
+    .hero h1{font-size: clamp(28px, 6vw, 48px); line-height:1.05;margin:0 0 12px}
+    .hero p{color:var(--muted);font-size:clamp(14px, 2.4vw, 18px);margin:0 auto 18px;max-width:760px}
+    .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+    .badge{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:8px 12px;border-radius:999px;font-size:13px;color:#cbd5e1}
+
+    .grid{display:grid;gap:18px}
+    .grid--3{grid-template-columns: repeat(1, minmax(0, 1fr))}
+    @media (min-width:720px){.grid--3{grid-template-columns: repeat(3, minmax(0, 1fr))}}
+
+    section{padding:40px 0}
+    h2{font-size: clamp(22px, 4.5vw, 32px); margin:0 0 12px}
+    .sub{color:var(--muted);margin:0 0 6px}
+
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1); border-radius:16px; padding:18px}
+    .card h3{margin:6px 0 6px;font-size:18px}
+    .card p{color:#cbd5e1;margin:0 0 10px}
+    .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(14,165,233,.18); color:#dbeafe; font-size:12px;border:1px solid rgba(14,165,233,.35)}
+
+    .price{font-weight:800;font-size:22px}
+    .list{padding-left:18px;margin:8px 0;color:#cbd5e1}
+
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    @media (min-width:820px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    .ph{aspect-ratio:1/1;border-radius:12px;background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(14,165,233,.12)); border:1px dashed rgba(255,255,255,.22); display:grid;place-items:center;color:#93c5fd}
+
+    details{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px}
+    summary{cursor:pointer;font-weight:700}
+
+    footer{padding:28px 0;color:#93a4b8}
+    .foot{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+    .foot small{opacity:.8}
+
+    .kpi{display:flex;gap:8px;align-items:center;color:#c7f9cc}
+    .kpi svg{width:18px;height:18px}
+
+    .col2{display:grid;gap:18px}
+    @media (min-width:900px){.col2{grid-template-columns:1.2fr .8fr;align-items:start}}
+
+    .floating-cta{position:fixed;right:16px;bottom:16px;z-index:50}
+    .floating-cta a{box-shadow:0 8px 30px rgba(0,0,0,.35)}
+
+    .visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "[TuNombre] - Cuidador/a de Perros",
+    "image": "https://[tudominio].com/foto-perfil.jpg",
+    "url": "https://[tudominio].com",
+    "telephone": "+54 [tu-telefono]",
+    "areaServed": "[Tu Ciudad/Barrio]",
+    "priceRange": "$$",
+    "sameAs": [
+      "https://instagram.com/[tuusuario]",
+      "https://www.facebook.com/[tuusuario]"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "[Ciudad]",
+      "addressRegion": "[Provincia]",
+      "addressCountry": "AR"
+    },
+    "serviceType": "Dog sitting; Dog walking",
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:00", "closes": "18:00"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="container nav">
+      <div class="logo" aria-label="[TuNombre] Cuidador de Perros">
+        <!-- Huella -->
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.5 7.5a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 0 1-5.6 0Zm7.4-.3a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 0 1-5.6 0ZM3.2 13.8c0-1.6 1.4-3.3 3.6-3.3 1.4 0 2.5.6 3.2 1.4.7-.8 1.8-1.4 3.2-1.4 2.2 0 3.6 1.7 3.6 3.3 0 1.6-1.4 3.3-3.6 3.3-.9 0-1.7-.3-2.4-.8-.7.5-1.5.8-2.4.8-2.2 0-3.6-1.7-3.6-3.3Z"/></svg>
+        <span>[TuNombre]</span>
+      </div>
+      <nav class="cta">
+        <a class="btn" href="#servicios">Servicios</a>
+        <a class="btn" href="#precios">Precios</a>
+        <a class="btn" href="#contacto">Contacto</a>
+        <a class="btn btn--primary" id="btn-whatsapp" href="#contacto">Reservar por WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="container">
+    <section class="hero">
+      <div class="badges">
+        <span class="badge">+ [X] años de experiencia</span>
+        <span class="badge">Primer visita de prueba</span>
+        <span class="badge">Seguro de responsabilidad opcional</span>
+      </div>
+      <h1>Cuidado de perros con <span style="color:#7dd3fc">confianza</span> y <span style="color:#99f6e4">cariño</span> en [Tu Ciudad]</h1>
+      <p>Hola, soy <strong>[TuNombre]</strong>. Ofrezco paseos, visitas a domicilio y guardería en casa. Trabajo con refuerzo positivo y actualizo por WhatsApp con fotos y ubicación para tu tranquilidad.</p>
+      <div class="cta" style="justify-content:center;margin-top:8px">
+        <a class="btn btn--primary" id="btn-whatsapp-hero" href="#contacto">Reservar ahora</a>
+        <a class="btn" href="#testimonios">Ver referencias</a>
+      </div>
+      <div class="kpi" style="justify-content:center;margin-top:14px">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 12.75 7.5 11.25 6.44 12.31 9 14.87 15.56 8.31 14.5 7.25 9 12.75Z"/></svg>
+        <span>Vacunación y necesidades del perro revisadas antes de iniciar.</span>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <p class="sub">Qué hago</p>
+      <h2>Servicios</h2>
+      <div class="grid grid--3">
+        <article class="card">
+          <span class="chip">Paseos</span>
+          <h3>Paseo individual</h3>
+          <p>Rutas seguras, sin tirones ni parques caninos si no lo pedís. Reporte con fotos al finalizar.</p>
+          <ul class="list">
+            <li>30–45–60 minutos</li>
+            <li>Refuerzo positivo</li>
+            <li>Seguimiento GPS opcional</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="chip">Visitas</span>
+          <h3>Visita a domicilio</h3>
+          <p>Agua/comida, juego y salida breve para necesidades. Ideal para cachorros y seniors.</p>
+          <ul class="list">
+            <li>20–40 minutos</li>
+            <li>Medicaciones orales</li>
+            <li>Informe por WhatsApp</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="chip">Guardería</span>
+          <h3>Guardería en casa</h3>
+          <p>Ambiente tranquilo con zonas de descanso. Máximo de perros a la vez: <strong>[número]</strong>.</p>
+          <ul class="list">
+            <li>Pernocte o diurno</li>
+            <li>Fotos y videos diarios</li>
+            <li>Se solicita libreta sanitaria</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="precios" class="col2">
+      <div>
+        <p class="sub">Transparencia</p>
+        <h2>Precios orientativos</h2>
+        <div class="card">
+          <h3>Paseos</h3>
+          <p class="price">desde AR$ [tu precio]</p>
+          <ul class="list">
+            <li>30 min: AR$ [ ]</li>
+            <li>45 min: AR$ [ ]</li>
+            <li>60 min: AR$ [ ]</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Visitas a domicilio</h3>
+          <p class="price">AR$ [ ] por 30 min</p>
+          <ul class="list">
+            <li>Incluye agua/comida/juego</li>
+            <li>Recargos por zona fuera de cobertura</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Guardería</h3>
+          <p class="price">noche desde AR$ [ ]</p>
+          <ul class="list">
+            <li>Descuentos por estadías largas</li>
+            <li>Se requiere presentación de vacunas</li>
+          </ul>
+        </div>
+      </div>
+      <aside>
+        <div class="card">
+          <h3>Zona de cobertura</h3>
+          <p>[Barrios/Zonas] de [Tu Ciudad]. Consultá por otras áreas.</p>
+        </div>
+        <div class="card">
+          <h3>Políticas</h3>
+          <ul class="list">
+            <li>Cancelación gratuita hasta 24 h antes</li>
+            <li>Evaluación previa del temperamento</li>
+            <li>Requisitos: vacunas al día y pipeta</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="galeria">
+      <p class="sub">Confianza</p>
+      <h2>Un vistazo</h2>
+      <div class="gallery" aria-label="Galería de fotos de perros durante paseos y guardería">
+        <div class="ph">Subí tu foto 1</div>
+        <div class="ph">Subí tu foto 2</div>
+        <div class="ph">Subí tu foto 3</div>
+        <div class="ph">Subí tu foto 4</div>
+      </div>
+    </section>
+
+    <section id="testimonios">
+      <p class="sub">Referencias</p>
+      <h2>Testimonios</h2>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>María • dueña de Luna</h3>
+          <p>“Excelente! Recibí fotos y actualizaciones en cada paseo. Luna volvió feliz y tranquila.”</p>
+        </article>
+        <article class="card">
+          <h3>Sebastián • dueño de Max</h3>
+          <p>“Muy responsable. Max es reactivo y [TuNombre] supo manejarlo con calma.”</p>
+        </article>
+        <article class="card">
+          <h3>Florencia • dueña de Coco</h3>
+          <p>“Guardería impecable, casa limpia y segura. Repetimos sin dudar.”</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <p class="sub">Dudas comunes</p>
+      <h2>Preguntas frecuentes</h2>
+      <div class="grid">
+        <details><summary>¿Cómo reservo?</summary><p>Escribime por WhatsApp con fechas, barrio y el tamaño/edad de tu perro. Te confirmo disponibilidad y precio.</p></details>
+        <details><summary>¿Qué pasa si llueve?</summary><p>Mantengo el paseo con equipo impermeable y ajusto la ruta por seguridad. Si hay tormenta fuerte, reprogramamos.</p></details>
+        <details><summary>¿Qué llevo para la guardería?</summary><p>Comida habitual, cama/manta con su olor, libreta sanitaria y correa/pretal.</p></details>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <p class="sub">Contacto</p>
+      <h2>Hablemos</h2>
+      <div class="card" style="display:grid;gap:10px">
+        <div class="cta">
+          <a class="btn btn--primary" id="btn-whatsapp-contact" href="#">WhatsApp</a>
+          <a class="btn" href="tel:+54[tu-telefono]">Llamar</a>
+          <a class="btn" href="mailto:[tuemail]?[subject]=Reserva%20cuidado%20de%20perro">Email</a>
+        </div>
+        <small>Al contactarme aceptás la <a href="#">política de privacidad</a> y el uso de datos para coordinar el servicio.</small>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-cta">
+    <a class="btn btn--primary" id="btn-whatsapp-float" href="#">Reservar por WhatsApp</a>
+  </div>
+
+  <footer>
+    <div class="container foot">
+      <small>© <span id="y"></span> [TuNombre]. Cuidador/a de Perros en [Tu Ciudad].</small>
+      <small>Hecho con cariño y muchas huellitas 🐾</small>
+    </div>
+  </footer>
+
+  <script>
+    // Ajustá tu WhatsApp y mensaje prellenado
+    const phone = "+54[tu-telefono]"; // incluye código de país sin 0 ni 15
+    const msg = `Hola [TuNombre], quiero reservar: \n• Servicio: [Paseo/Visita/Guardería]\n• Fechas: [dd/mm – dd/mm]\n• Barrio: [ ]\n• Perro: [raza/edad/peso]\n`;
+    const urlWA = `https://wa.me/${phone.replace(/\D/g,'')}?text=${encodeURIComponent(msg)}`;
+
+    const links = [
+      document.getElementById('btn-whatsapp'),
+      document.getElementById('btn-whatsapp-hero'),
+      document.getElementById('btn-whatsapp-contact'),
+      document.getElementById('btn-whatsapp-float')
+    ].filter(Boolean);
+    links.forEach(a=>{a.href=urlWA; a.setAttribute('rel','noopener'); a.setAttribute('target','_blank')});
+
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
